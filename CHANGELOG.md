@@ -283,7 +283,7 @@ Found by reviewing every middleware of `pratique` before its first release:
   on the container stack. The Heroku guide, the READMEs and the Docker page
   describe both ways, and the Heroku CLI setup.
 - **Vitesse instead of axum.** The `Shield` and the `SignatureLayer` are
-  [Vitesse](https://vitesse-f16135654c3d.herokuapp.com/) middlewares
+  [Vitesse](https://vitesse-6iu6.onrender.com/) middlewares
   (`app.middleware(Shield::recommended())`, feature `vitesse`, enabled by
   default): the guards receive the peer address of the connection, and what they
   add to the request (`ClientIp`, `RequestIdValue`, `CspNonce`, `CsrfToken`,
@@ -302,7 +302,7 @@ Found by reviewing every middleware of `pratique` before its first release:
 - Credits: Solidify joins the projects linked by the README, the license and the
   website's footer.
 - `securite::VERSION`, the version of the crate.
-- Website rewritten with [Active](https://active-c1883a966650.herokuapp.com/) instead of
+- Website rewritten with [Active](https://active-w461.onrender.com/) instead of
   Yew and Trunk: the web server (protected by Securite itself) renders every page
   with complete SEO tags (canonical address, `hreflang` alternates, Open Graph,
   JSON-LD, sitemap) under `/{fr,en,es}/…`, and only the interactive parts

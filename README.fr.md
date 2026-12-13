@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Securite : protégez vos API Rust contre le XSS, l'injection SQL et les robots](https://raw.githubusercontent.com/maxlestage/Securite/master/site/static/og-image.jpg)](https://securite-2db4c1994be7.herokuapp.com/)
+[![Securite : protégez vos API Rust contre le XSS, l'injection SQL et les robots](https://raw.githubusercontent.com/maxlestage/Securite/master/site/static/og-image.jpg)](https://securite-kzei.onrender.com/)
 
 # 🛡️ Securite
 
@@ -22,7 +22,7 @@ Ce dépôt contient :
 |---|---|
 | [`crates/securite`](crates/securite) | La **crate `securite`** (prête pour crates.io) : 23 middlewares de sécurité pour Vitesse, et pour tower / hyper / tonic, plus le hachage et la politique des mots de passe, la limitation des connexions, les autorisations et le contrôle d'accès, les sessions, JWT / JWKS, le chiffrement, les URL signées, TOTP, les rapports CSP et security.txt |
 | [`crates/pratique`](crates/pratique) | La **crate `pratique`** : 14 middlewares Vitesse du quotidien sans rapport avec la sécurité (ETag, Cache-Control, cache de réponses, access logs, métriques Prometheus, temps de réponse, slash final, redirections, health checks, mode maintenance, en-têtes, langue, dépréciation d'API, `Idempotency-Key`) |
-| [`site`](site) | Le **site de présentation**, écrit avec [Active](https://active-c1883a966650.herokuapp.com/) : pages rendues par le serveur avec un SEO complet, îlots WebAssembly, animé, FR / EN / ES, documentation classée par catégories, playground d'attaques en direct, PWA installable qui fonctionne hors ligne |
+| [`site`](site) | Le **site de présentation**, écrit avec [Active](https://active-w461.onrender.com/) : pages rendues par le serveur avec un SEO complet, îlots WebAssembly, animé, FR / EN / ES, documentation classée par catégories, playground d'attaques en direct, PWA installable qui fonctionne hors ligne |
 | [`server`](server) | Le serveur Vitesse qui rend et héberge le site et l'API du playground — protégé par `securite` lui-même |
 | [`docs`](docs) | La **documentation** (52 pages × 3 langues), compilée dans le site |
 | [`RustConfig`](RustConfig), [`Procfile`](Procfile), [`heroku-build.sh`](heroku-build.sh), [`app.json`](app.json) | **Déploiement Heroku en un geste** avec le buildpack Rust (`emk/rust`) |
@@ -82,7 +82,7 @@ Guide complet : [docs/fr/heroku-from-phone.md](docs/fr/heroku-from-phone.md).
 
 ## Site
 
-Le site est servi uniquement par Heroku, à l'adresse **https://securite-2db4c1994be7.herokuapp.com/** : GitHub
+Le site est servi uniquement par Heroku, à l'adresse **https://securite-kzei.onrender.com/** : GitHub
 n'héberge que le code. Le serveur sait toujours l'exporter en fichiers statiques
 (`securite-server export`), ce que la CI vérifie à chaque push.
 
@@ -142,4 +142,4 @@ les droits à l'auteur, comme l'indique la licence.
 ## Crédits
 
 Conçu et développé par Maxime Nathan Lestage,
-au sein d'une même famille de projets Rust : [Active](https://active-c1883a966650.herokuapp.com/), [Vitesse](https://vitesse-f16135654c3d.herokuapp.com/), [Securite](https://securite-2db4c1994be7.herokuapp.com/), [Memoire](https://memoire-7f4525f1fdaf.herokuapp.com/), [Nuage DB](https://github.com/maxlestage/Nuage) et [Paquets](https://paquets-90dfc06b6fea.herokuapp.com/).
+au sein d'une même famille de projets Rust : [Active](https://active-w461.onrender.com/), [Vitesse](https://vitesse-6iu6.onrender.com/), [Securite](https://securite-kzei.onrender.com/), [Memoire](https://memoire-fxo6.onrender.com/), [Nuage DB](https://github.com/maxlestage/Nuage) et [Paquets](https://paquets.onrender.com/).

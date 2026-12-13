@@ -1,4 +1,4 @@
-//! The securite website, written with [active](https://active-c1883a966650.herokuapp.com/).
+//! The securite website, written with [active](https://active-w461.onrender.com/).
 //!
 //! - Natively, [`render`] renders every page (complete SEO, islands), the web app
 //!   manifest and the service worker; `securite-server` serves them behind its own

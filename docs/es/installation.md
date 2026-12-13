@@ -34,10 +34,10 @@ vitesse = { git = "https://github.com/maxlestage/Vitesse" }
 |---|---|
 | Versión actual | 0.2.3 |
 | Versión mínima de Rust soportada | 1.90 (edición 2024) |
-| Licencia | Propietaria (© Maxime Nathan Lestage, todos los derechos reservados): uso libre como dependencia, ver [LICENSE](https://securite-2db4c1994be7.herokuapp.com/static/LICENSE.txt) |
+| Licencia | Propietaria (© Maxime Nathan Lestage, todos los derechos reservados): uso libre como dependencia, ver [LICENSE](https://securite-kzei.onrender.com/static/LICENSE.txt) |
 | Código unsafe | Ninguno, el crate usa `#![forbid(unsafe_code)]` |
 | Dependencias nativas | Ninguna (Rust puro) |
-| Repositorio | `https://securite-2db4c1994be7.herokuapp.com/` |
+| Repositorio | `https://securite-kzei.onrender.com/` |
 
 ## Features de Cargo
 

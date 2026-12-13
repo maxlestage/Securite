@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Securite: armor your Rust APIs against XSS, SQL injection and bots](https://raw.githubusercontent.com/maxlestage/Securite/master/site/static/og-image.jpg)](https://securite-2db4c1994be7.herokuapp.com/)
+[![Securite: armor your Rust APIs against XSS, SQL injection and bots](https://raw.githubusercontent.com/maxlestage/Securite/master/site/static/og-image.jpg)](https://securite-kzei.onrender.com/)
 
 # 🛡️ Securite
 
@@ -22,7 +22,7 @@ This repository contains:
 |---|---|
 | [`crates/securite`](crates/securite) | The **`securite` crate** (ready for crates.io): 23 security middlewares for Vitesse, and for tower / hyper / tonic, plus password hashing and policy, login throttling, authorization gates and access control, sessions, JWT / JWKS, encryption, signed URLs, TOTP, CSP reports and security.txt |
 | [`crates/pratique`](crates/pratique) | The **`pratique` crate**: 14 everyday Vitesse middlewares that have nothing to do with security (ETag, Cache-Control, response cache, access logs, Prometheus metrics, response time, trailing slash, redirects, health checks, maintenance mode, headers, locale, API deprecation, `Idempotency-Key`) |
-| [`site`](site) | The **website**, written with [Active](https://active-c1883a966650.herokuapp.com/): pages rendered on the server with complete SEO, WebAssembly islands, animated, FR / EN / ES, documentation hub by category, live attack playground, installable PWA that works offline |
+| [`site`](site) | The **website**, written with [Active](https://active-w461.onrender.com/): pages rendered on the server with complete SEO, WebAssembly islands, animated, FR / EN / ES, documentation hub by category, live attack playground, installable PWA that works offline |
 | [`server`](server) | The Vitesse server that renders and hosts the website and its playground API — protected by `securite` itself |
 | [`docs`](docs) | The **documentation** (52 pages × 3 languages), compiled into the website |
 | [`RustConfig`](RustConfig), [`Procfile`](Procfile), [`heroku-build.sh`](heroku-build.sh), [`app.json`](app.json) | **One-tap Heroku deployment** with the Rust buildpack (`emk/rust`) |
@@ -80,7 +80,7 @@ Full guide: [docs/en/heroku-from-phone.md](docs/en/heroku-from-phone.md).
 
 ## Website
 
-The website is served by Heroku only, at **https://securite-2db4c1994be7.herokuapp.com/**: GitHub only hosts the
+The website is served by Heroku only, at **https://securite-kzei.onrender.com/**: GitHub only hosts the
 code. The server can still export it as static files (`securite-server export`),
 which the CI checks on every push.
 
@@ -138,4 +138,4 @@ to the author, as the license states.
 ## Credits
 
 Designed and developed by Maxime Nathan Lestage,
-as part of one family of Rust projects: [Active](https://active-c1883a966650.herokuapp.com/), [Vitesse](https://vitesse-f16135654c3d.herokuapp.com/), [Securite](https://securite-2db4c1994be7.herokuapp.com/), [Memoire](https://memoire-7f4525f1fdaf.herokuapp.com/), [Nuage DB](https://github.com/maxlestage/Nuage) and [Paquets](https://paquets-90dfc06b6fea.herokuapp.com/).
+as part of one family of Rust projects: [Active](https://active-w461.onrender.com/), [Vitesse](https://vitesse-6iu6.onrender.com/), [Securite](https://securite-kzei.onrender.com/), [Memoire](https://memoire-fxo6.onrender.com/), [Nuage DB](https://github.com/maxlestage/Nuage) and [Paquets](https://paquets.onrender.com/).

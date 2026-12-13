@@ -397,12 +397,12 @@ mod tests {
             // The six projects of the ecosystem (Nuage DB on its repository), this one
             // marked as the current page.
             for url in [
-                "https://active-c1883a966650.herokuapp.com/",
-                "https://vitesse-f16135654c3d.herokuapp.com/",
-                "https://securite-2db4c1994be7.herokuapp.com/",
-                "https://memoire-7f4525f1fdaf.herokuapp.com/",
+                "https://active-w461.onrender.com/",
+                "https://vitesse-6iu6.onrender.com/",
+                "https://securite-kzei.onrender.com/",
+                "https://memoire-fxo6.onrender.com/",
                 "https://github.com/maxlestage/Nuage",
-                "https://paquets-90dfc06b6fea.herokuapp.com/",
+                "https://paquets.onrender.com/",
             ] {
                 assert!(footer.contains(&format!(r#"href="{url}""#)), "{lang} {url}");
             }

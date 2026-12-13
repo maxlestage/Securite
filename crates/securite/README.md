@@ -1,4 +1,4 @@
-[![Securite: armor your Rust APIs against XSS, SQL injection and bots](https://raw.githubusercontent.com/maxlestage/Securite/master/site/static/og-image.jpg)](https://securite-2db4c1994be7.herokuapp.com/)
+[![Securite: armor your Rust APIs against XSS, SQL injection and bots](https://raw.githubusercontent.com/maxlestage/Securite/master/site/static/og-image.jpg)](https://securite-kzei.onrender.com/)
 
 # Securite
 
@@ -10,7 +10,7 @@
 
 **Fast, easy, batteries-included security middlewares for Rust web services.**
 
-`securite` protects a [Vitesse](https://vitesse-f16135654c3d.herokuapp.com/) application
+`securite` protects a [Vitesse](https://vitesse-6iu6.onrender.com/) application
 with one line, and any [tower](https://docs.rs/tower) stack — hyper, tonic, Poem,
 Salvo… — with a single layer, the `Shield`, or with individual middlewares.
 
@@ -159,4 +159,4 @@ to the author, as the license states.
 ## Credits
 
 Designed and developed by Maxime Nathan Lestage,
-as part of one family of Rust projects: [Active](https://active-c1883a966650.herokuapp.com/), [Vitesse](https://vitesse-f16135654c3d.herokuapp.com/), [Securite](https://securite-2db4c1994be7.herokuapp.com/), [Memoire](https://memoire-7f4525f1fdaf.herokuapp.com/) and [Paquets](https://paquets-90dfc06b6fea.herokuapp.com/).
+as part of one family of Rust projects: [Active](https://active-w461.onrender.com/), [Vitesse](https://vitesse-6iu6.onrender.com/), [Securite](https://securite-kzei.onrender.com/), [Memoire](https://memoire-fxo6.onrender.com/) and [Paquets](https://paquets.onrender.com/).
