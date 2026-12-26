@@ -2586,7 +2586,7 @@ checksum = "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a"
 [[package]]
 name = "vitesse"
 version = "0.2.3"
-source = "git+https://github.com/maxlestage/Vitesse#045eec23d2486e232d42a4742d716d89a44f09b9"
+source = "git+https://github.com/maxlestage/Vitesse#5e2c806ccbedb221ba288a1b5bed78470bf06115"
 dependencies = [
  "brotli",
  "bytes",
